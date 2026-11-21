@@ -1,0 +1,10 @@
+- [MicroRTS AI Competition - Google](https://sites.google.com/site/micrortsaicompetition/introduction)  
+- [python-microRTS client library Documentation - douglasrizzo](https://douglasrizzo.com.br/python-microRTS/index.html)
+- [python-microRTS GithHub - douglasrizzo](https://github.com/douglasrizzo/python-microRTS)  
+- [python-microRTS client library pypi.org page - Chris Bramford](https://pypi.org/project/python-microRTS/)
+- [Original python-microRTS Github by Chris Bramford](https://github.com/Bam4d/python-microRTS)
+- [Santiago Ontanon Youtube - microRTS](https://www.youtube.com/watch?v=Or3IZaRRYIQ)  
+- [Santiago Ontanon Youtube - Setting up microRTS](https://www.youtube.com/watch?v=_jVOMNqw3Qs)  
+- [Santiago Ontanon Youtube - Creating a bot for microRTS](https://www.youtube.com/watch?v=BikqC5gZWhU)  
+- [Santiago Ontanon Youtube - human vs NaiveMCTS](https://www.youtube.com/watch?v=ZsKKAoiD7B0)  
+
